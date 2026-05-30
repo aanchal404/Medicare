@@ -4,7 +4,7 @@ import { CircleChevronDown, CircleChevronUp, Medal, MousePointer2Off, Search, X 
 import { Link } from "react-router-dom";
 
 const DoctorsPage = () => {
-  const API_BASE = "http://localhost:4000";
+  const API_BASE = "https://medicare-backend-6xyy.onrender.com";
 
   const [allDoctors, setAllDoctors] = useState([]);
   const [loading, setLoading] = useState(true);

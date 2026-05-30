@@ -15,7 +15,7 @@ import {
   CheckCircle,
 } from "lucide-react";
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-6xyy.onrender.com";
 //  HELPERS FUNCTION
 function formatTwo(n) {
   return String(n).padStart(2, "0");

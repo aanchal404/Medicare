@@ -6,7 +6,7 @@ import {
 } from "../assets/dummyStyles";
 import { Calendar, Search, BadgeIndianRupee } from "lucide-react";
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-6xyy.onrender.com";
 
 // HELPERS FUNCTION
 // this function returns the date as 22 Jan 2026
