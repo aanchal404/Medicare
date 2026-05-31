@@ -40,31 +40,31 @@ const Footer = () => {
       Icon: Facebook,
       color: footerStyles.facebookColor,
       name: "Facebook",
-      href: "https://www.facebook.com/people/Hexagon-Digital-Services/61567156598660/",
+      href: "https://www.facebook.com/",
     },
     {
       Icon: Twitter,
       color: footerStyles.twitterColor,
       name: "Twitter",
-      href: "https://www.linkedin.com/company/hexagondigtial-services/",
+      href: "https://x.com/",
     },
     {
       Icon: Instagram,
       color: footerStyles.instagramColor,
       name: "Instagram",
-      href: "http://instagram.com/hexagondigitalservices?igsh=MWp2NG1oNTlibWVnZA%3D%3D",
+      href: "https://www.instagram.com/accounts/login/",
     },
     {
       Icon: Linkedin,
       color: footerStyles.linkedinColor,
       name: "LinkedIn",
-      href: "https://www.linkedin.com/company/hexagondigtial-services/",
+      href: "https://www.linkedin.com/in/aanchal-yadav-06779b352/",
     },
     {
       Icon: Youtube,
       color: footerStyles.youtubeColor,
       name: "YouTube",
-      href: "https://youtube.com/@hexagondigitalservices?si=lxEFYNCP42t6AoDJ",
+      href: "https://www.youtube.com/",
     },
   ];
   return (
@@ -239,11 +239,11 @@ const Footer = () => {
           <div className={footerStyles.designerText}>
             <span>Designed by</span>
             <a
-              href="https://www.hexagondigitalservices.com"
+              href="http://www.youtube.com/@AanchalYadav-t7k"
               target="_blank"
               className={footerStyles.designerLink}
             >
-              Hexagon Digital Services
+              Aanchal Yadav
             </a>
           </div>
         </div>
